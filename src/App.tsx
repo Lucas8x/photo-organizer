@@ -18,13 +18,11 @@ if (import.meta.env.MODE === 'development') {
 }
 
 const currentWindow = getCurrentWindow();
-let isFullscreen = false;
 
 document.addEventListener('keydown', async (e) => {
   if (e.key === 'F11') {
     e.preventDefault();
-    await currentWindow.setFullscreen(!isFullscreen);
-    isFullscreen = !isFullscreen;
+    await currentWindow.setFullscreen(!(await currentWindow.isFullscreen()));
   }
 });
 
