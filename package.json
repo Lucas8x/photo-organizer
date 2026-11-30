@@ -1,7 +1,7 @@
 {
   "name": "photo-organizer",
   "private": true,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Organize your photos choosing destination folder with keybinds",
   "author": "Lucas Emanuel <lucasemanuel8x@gmail.com>",
   "type": "module",
